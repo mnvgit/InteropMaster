@@ -10,7 +10,7 @@ extern "C" {
     __declspec(dllexport) BSTR SayHello(BSTR name)
     {
         wstring wname(name, SysStringLen(name));
-        wstring greeting = L"Hello, " + wname + L"!";
+        wstring greeting = L"[C++ dllexport]: SayHello(name): Hello, " + wname + L"!";
 
         // Allocate new BSTR and return
         return SysAllocStringLen(greeting.c_str(), (UINT)greeting.size());
@@ -25,6 +25,6 @@ extern "C" {
     // Prints sum of two integers
     __declspec(dllexport) void PrintSum(int num1, int num2)
     {
-        cout << "Sum From C++: num1 + num2 = " << static_cast<long long>(num1) + num2 << endl;
+        cout << "[C++ dllexport]: PrintSum(int, int): " << num1 << " + " << num2 << " = " << static_cast<long long>(num1) + num2 << endl;
     }
 }

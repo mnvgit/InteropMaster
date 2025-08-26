@@ -39,7 +39,7 @@ namespace SystemPowerStatusWorker
             Console.WriteLine(HelloWrapper.SayHello("Mike"));
 
             // LibraryImport
-            Console.WriteLine($"GetSum({int.MaxValue}, {int.MaxValue}) = {GetSum(int.MaxValue, int.MaxValue)}");
+            Console.WriteLine($"[C++ dllexport]: GetSum(int, int): {int.MaxValue} + {int.MaxValue} = {GetSum(int.MaxValue, int.MaxValue)}");
             PrintSum(int.MaxValue, 10);
             Console.WriteLine(SayHello("Mike"));
         }
